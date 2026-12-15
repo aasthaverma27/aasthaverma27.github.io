@@ -45,13 +45,32 @@
         <header><h3>Founding Engineer, Robot Learning<span>ET Robotics · humanoid and bipedal robots for factories and MSMEs</span></h3><span class="date">Sep 2025 – Present</span></header>
         <div class="where"><svg class="ico s" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>On-site · 12–15 person team</div>
         <p>I own the humanoid manipulation policy stack end to end, from RL training and VLA fine-tuning to simulation and teleop data infrastructure, through to deployment on a Unitree G1.</p>
+        <h4>Vision-language-action models</h4>
         <ul>
-          <li>Steered frozen VLAs with RL (DSRL): <strong>55% → 70%</strong> zero-shot on the real G1, <strong>48% → 78%</strong> on GR00T N1.7 cube sorting</li>
-          <li>Built a Real2Sim2Real pipeline that trains VLAs only in a photoreal digital twin: 75% zero-shot on the real robot</li>
-          <li>Took <a href="/projects/dexterous-rl/">dexterous pick-and-place</a> from zero to a <strong>96%</strong> lift rate with SAPG in MuJoCo-Warp</li>
-          <li>Set up whole-body teleoperation (TWIST2, GR00T-WBC), synthetic LeRobot data pipelines and Isaac Lab locomotion policies (90% success)</li>
+          <li>Trained a SAC agent in simulation to steer a frozen π0.5 VLA (DSRL). It transferred zero-shot to the real G1 and raised success from <strong>55% (28/51) to 70% (35/50)</strong></li>
+          <li>Applied the same method to a frozen GR00T N1.7 on three-cube sorting: full-task success rose from <strong>48% to 78%</strong> and per-cube from <strong>79% to 89%</strong> over 60 episodes, with no weight updates</li>
+          <li>Fine-tuned GR00T N1.6 for pick and place in MuJoCo with LiDAR, depth-camera and IMU inputs, ran open-loop evaluations, and investigated collision avoidance during whole-body tasks</li>
         </ul>
-        <div class="pills"><span class="pill">GR00T N1.6/N1.7</span><span class="pill">π0.5</span><span class="pill">SAC</span><span class="pill">SAPG</span><span class="pill">MuJoCo</span><span class="pill">Isaac Lab</span><span class="pill">3DGS</span><span class="pill">Unitree G1</span></div>
+        <h4>Sim-to-real</h4>
+        <ul>
+          <li>Built a Real2Sim2Real pipeline that trains a humanoid VLA only in a photoreal digital twin: <strong>80% in sim, 75% zero-shot</strong> on the real G1 with no real-world data</li>
+          <li>Reconstructed the room with COLMAP and 3D Gaussian Splatting (33–35 dB PSNR), with SAM-3D object meshes in a metric MuJoCo scene and calibrated cameras</li>
+          <li>Fully fine-tuned π0.5 on <strong>412 simulated episodes</strong>: 52% in sim and 55% (28/51) on the real robot</li>
+          <li>Traced a 0/8 real-robot failure with Grad-CAM, occlusion maps and integrated gradients: the policy was looking at the robot's arms, not the fruit. Fixed it in simulation</li>
+          <li>Found that real grasps slip far more than simulated ones (66% vs 98–99% still closed after 2 s) and covered the gap with finger-friction randomization</li>
+        </ul>
+        <h4>Reinforcement learning and control</h4>
+        <ul>
+          <li>Took <a href="/projects/dexterous-rl/">dexterous pick-and-place</a> from zero to a <strong>96%</strong> lift rate by redesigning the reward and curriculum for SAPG policies in GPU-parallel MuJoCo-Warp (G1 arm, BrainCo Revo2 hand)</li>
+          <li>Trained locomotion policies in Isaac Lab to a <strong>90%</strong> success rate</li>
+          <li>Built a motion-capture retargeting and sim-to-real pipeline with GVHMR that trains motion-imitation policies with RL</li>
+        </ul>
+        <h4>Teleoperation and data</h4>
+        <ul>
+          <li>Set up whole-body teleoperation of the Unitree G1 with TWIST2 and GR00T-WBC</li>
+          <li>Collected <strong>145+</strong> VR-teleop episodes with domain randomization, and built synthetic data pipelines that produce LeRobot-format datasets for VLA fine-tuning</li>
+        </ul>
+        <div class="pills"><span class="pill">GR00T N1.6/N1.7</span><span class="pill">π0.5</span><span class="pill">SAC</span><span class="pill">SAPG</span><span class="pill">MuJoCo</span><span class="pill">Isaac Lab</span><span class="pill">3DGS</span><span class="pill">LeRobot</span><span class="pill">PyTorch</span><span class="pill">Unitree G1</span></div>
       </div>
     </li>
     <li>
