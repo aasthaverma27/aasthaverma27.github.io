@@ -36,7 +36,7 @@ export const PROJECTS = [
   {
     id: 'dexterous-rl', hideOnHome: true,
     title: 'Dexterous cube pick-and-place with GPU-parallel RL',
-    area: 'learning', tags: ['humanoid'], org: 'ET Robotics',
+    area: 'learning', tags: ['humanoid'], org: 'Research project',
     result: '0 → 96% lift rate',
     description: 'Dexterous pick-and-place with a Unitree G1 arm and a BrainCo Revo2 multi-fingered hand, trained with SAPG reinforcement learning in GPU-parallel MuJoCo-Warp. The policy started at a 0% lift rate; redesigning the reward and the training curriculum took it to 96%.',
     overview: [

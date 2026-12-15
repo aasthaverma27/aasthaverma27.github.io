@@ -119,7 +119,7 @@ ${nav('projects')}
       <h3>Key result</h3>
       <p class="big">${esc(p.result)}</p>
       <dl>
-        <div><dt>Where</dt><dd>${esc(p.org)}</dd></div>
+        ${/project$/.test(p.org) ? '' : `<div><dt>Where</dt><dd>${esc(p.org)}</dd></div>`}
         ${p.when ? `<div><dt>When</dt><dd>${esc(p.when)}</dd></div>` : ''}
         ${p.team ? '<div><dt>Type</dt><dd>Team project</dd></div>' : ''}
         <div><dt>Area</dt><dd>${esc(areas)}</dd></div>
