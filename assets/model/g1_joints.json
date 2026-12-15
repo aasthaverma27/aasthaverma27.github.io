@@ -1,0 +1,346 @@
+{
+ "left_hip_pitch_link": {
+  "joint": "left_hip_pitch_joint",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ]
+ },
+ "left_hip_roll_link": {
+  "joint": "left_hip_roll_joint",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ]
+ },
+ "left_hip_yaw_link": {
+  "joint": "left_hip_yaw_joint",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "left_knee_link": {
+  "joint": "left_knee_joint",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ]
+ },
+ "left_ankle_pitch_link": {
+  "joint": "left_ankle_pitch_joint",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ]
+ },
+ "left_ankle_roll_link": {
+  "joint": "left_ankle_roll_joint",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ]
+ },
+ "right_hip_pitch_link": {
+  "joint": "right_hip_pitch_joint",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ]
+ },
+ "right_hip_roll_link": {
+  "joint": "right_hip_roll_joint",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ]
+ },
+ "right_hip_yaw_link": {
+  "joint": "right_hip_yaw_joint",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "right_knee_link": {
+  "joint": "right_knee_joint",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ]
+ },
+ "right_ankle_pitch_link": {
+  "joint": "right_ankle_pitch_joint",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ]
+ },
+ "right_ankle_roll_link": {
+  "joint": "right_ankle_roll_joint",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ]
+ },
+ "waist_yaw_link": {
+  "joint": "waist_yaw_joint",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "waist_roll_link": {
+  "joint": "waist_roll_joint",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ]
+ },
+ "torso_link": {
+  "joint": "waist_pitch_joint",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ]
+ },
+ "left_shoulder_pitch_link": {
+  "joint": "left_shoulder_pitch_joint",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ]
+ },
+ "left_shoulder_roll_link": {
+  "joint": "left_shoulder_roll_joint",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ]
+ },
+ "left_shoulder_yaw_link": {
+  "joint": "left_shoulder_yaw_joint",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "left_elbow_link": {
+  "joint": "left_elbow_joint",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ]
+ },
+ "left_wrist_roll_link": {
+  "joint": "left_wrist_roll_joint",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ]
+ },
+ "left_wrist_pitch_link": {
+  "joint": "left_wrist_pitch_joint",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ]
+ },
+ "left_wrist_yaw_link": {
+  "joint": "left_wrist_yaw_joint",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "left_hand_thumb_0_link": {
+  "joint": "left_hand_thumb_0_joint",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ]
+ },
+ "left_hand_thumb_1_link": {
+  "joint": "left_hand_thumb_1_joint",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "left_hand_thumb_2_link": {
+  "joint": "left_hand_thumb_2_joint",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "left_hand_middle_0_link": {
+  "joint": "left_hand_middle_0_joint",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "left_hand_middle_1_link": {
+  "joint": "left_hand_middle_1_joint",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "left_hand_index_0_link": {
+  "joint": "left_hand_index_0_joint",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "left_hand_index_1_link": {
+  "joint": "left_hand_index_1_joint",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "right_shoulder_pitch_link": {
+  "joint": "right_shoulder_pitch_joint",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ]
+ },
+ "right_shoulder_roll_link": {
+  "joint": "right_shoulder_roll_joint",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ]
+ },
+ "right_shoulder_yaw_link": {
+  "joint": "right_shoulder_yaw_joint",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "right_elbow_link": {
+  "joint": "right_elbow_joint",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ]
+ },
+ "right_wrist_roll_link": {
+  "joint": "right_wrist_roll_joint",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ]
+ },
+ "right_wrist_pitch_link": {
+  "joint": "right_wrist_pitch_joint",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ]
+ },
+ "right_wrist_yaw_link": {
+  "joint": "right_wrist_yaw_joint",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "right_hand_thumb_0_link": {
+  "joint": "right_hand_thumb_0_joint",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ]
+ },
+ "right_hand_thumb_1_link": {
+  "joint": "right_hand_thumb_1_joint",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "right_hand_thumb_2_link": {
+  "joint": "right_hand_thumb_2_joint",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "right_hand_middle_0_link": {
+  "joint": "right_hand_middle_0_joint",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "right_hand_middle_1_link": {
+  "joint": "right_hand_middle_1_joint",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "right_hand_index_0_link": {
+  "joint": "right_hand_index_0_joint",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "right_hand_index_1_link": {
+  "joint": "right_hand_index_1_joint",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ }
+}
