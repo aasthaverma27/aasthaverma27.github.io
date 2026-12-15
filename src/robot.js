@@ -67,11 +67,19 @@ const MOVES = {
     }),
   },
   left_arm: {
-    dur: 2.8, hint: 'left arm · click for a fist pump', status: 'fist pump ✊',
-    pose: (t) => ({
-      left_shoulder_pitch_joint: -2.0 + Math.sin(t * 8) * 0.22, left_shoulder_roll_joint: 0.45,
-      left_elbow_joint: 0.1 + Math.sin(t * 8) * 0.3, ...fist('left', 1),
-    }),
+    dur: 4.6, hint: 'left arm · click for a robot dance', status: 'dancing 🤖',
+    // one forearm up, the other down, swapping sides on the beat with a small bounce
+    pose: (t) => {
+      const beat = Math.tanh(3 * Math.sin(t * 4.2)), knee = 0.42 + 0.16 * Math.cos(t * 8.4);
+      return {
+        left_shoulder_pitch_joint: 0, left_shoulder_roll_joint: 1.2,
+        left_shoulder_yaw_joint: 1.5 * beat, left_elbow_joint: 0,
+        right_shoulder_pitch_joint: 0, right_shoulder_roll_joint: -1.2,
+        right_shoulder_yaw_joint: 1.5 * beat, right_elbow_joint: 0,
+        waist_yaw_joint: 0.22 * beat, waist_roll_joint: 0.07 * beat,
+        ...bend('left', knee), ...bend('right', knee),
+      };
+    },
   },
   left_leg: {
     dur: 3.6, hint: 'left leg · click to march', status: 'marching',
